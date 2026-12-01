@@ -96,6 +96,4 @@ Segurança da Informação · Infraestrutura · Cloud Computing · Automação �
 **Tecnologia, segurança e inovação para transformar processos em resultados.**
 
 </div>
----
 
-*Tecnologia, segurança e inovação para transformar processos em resultados.*
